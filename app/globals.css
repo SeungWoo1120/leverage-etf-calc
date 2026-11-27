@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  /* 웹폰트를 내려받지 않는다. 기기에 Pretendard가 있으면 쓰고, 없으면 시스템 한글 글꼴. */
+  --font-sans: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic",
+    "Noto Sans KR", system-ui, sans-serif;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: #f2f4f6;
+  color: #191f28;
+}
