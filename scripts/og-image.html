@@ -1,0 +1,70 @@
+<!doctype html>
+<!--
+  공유 미리보기 이미지(app/opengraph-image.png, 1200×630)의 원본.
+  글자를 고친 뒤 크롬으로 다시 찍는다. <레포>는 이 레포의 절대 경로(예: C:/work/leverage-etf-calc).
+  chrome --headless=new --hide-scrollbars --force-device-scale-factor=1 --window-size=1200,630 --screenshot=<레포>/app/opengraph-image.png file:///<레포>/scripts/og-image.html
+  app/apple-icon.png 은 app/icon.svg 를 파란 배경(#3b82f6) 위 180×180 으로 찍은 것이다.
+  숫자는 앱에서 SOXL 평단 30·현재가 15·100주, $1,500 물타기를 넣었을 때의 실제 결과다.
+-->
+<html lang="ko">
+<meta charset="utf-8" />
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    width: 1200px; height: 630px; overflow: hidden;
+    background: #f2f4f6; color: #191f28;
+    font-family: "Noto Sans KR", "Malgun Gothic", sans-serif;
+    display: flex; align-items: center; gap: 56px; padding: 0 72px 0 80px;
+  }
+  .left { flex: 1; }
+  .brand { display: flex; align-items: center; gap: 14px; font-size: 26px; font-weight: 700; color: #4e5968; }
+  .brand img { width: 56px; height: 56px; }
+  h1 { margin-top: 36px; font-size: 68px; line-height: 1.22; font-weight: 800; letter-spacing: -2px; }
+  h1 em { font-style: normal; color: #3b82f6; }
+  .sub { margin-top: 22px; font-size: 28px; color: #6b7684; font-weight: 500; }
+  .chips { margin-top: 36px; display: flex; gap: 10px; }
+  .chips span { background: #fff; border-radius: 999px; padding: 8px 18px; font-size: 22px; font-weight: 700; color: #4e5968; }
+  .chips small { font-size: 18px; font-weight: 500; color: #8b95a1; margin-left: 4px; }
+
+  .card { width: 430px; background: #fff; border-radius: 36px; padding: 34px 34px 30px; box-shadow: 0 20px 50px rgba(25,31,40,.08); }
+  .head { display: flex; justify-content: space-between; align-items: baseline; }
+  .head b { font-size: 30px; font-weight: 800; }
+  .head b small { font-size: 20px; color: #8b95a1; font-weight: 600; margin-left: 6px; }
+  .head span { font-size: 17px; color: #8b95a1; }
+  .label { margin-top: 18px; font-size: 19px; color: #6b7684; }
+  .big { font-size: 64px; font-weight: 800; color: #2563eb; letter-spacing: -1px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .row { display: flex; justify-content: space-between; margin-top: 14px; font-size: 21px; }
+  .row span { color: #6b7684; }
+  .row b { font-weight: 800; font-variant-numeric: tabular-nums; }
+  .water { margin-top: 22px; background: #eff6ff; border-radius: 22px; padding: 18px 20px; }
+  .water p { font-size: 19px; font-weight: 700; color: #1d4ed8; margin-bottom: 12px; }
+  .bar { display: flex; align-items: center; gap: 12px; font-size: 18px; margin-top: 8px; }
+  .bar span { width: 70px; color: #6b7684; }
+  .bar i { flex: 1; height: 14px; background: #fff; border-radius: 99px; overflow: hidden; }
+  .bar i::after { content: ""; display: block; height: 100%; width: var(--w); background: var(--c); border-radius: 99px; }
+  .bar b { width: 92px; text-align: right; font-weight: 800; font-variant-numeric: tabular-nums; }
+</style>
+<body>
+  <div class="left">
+    <div class="brand"><img src="../app/icon.svg" alt="" />레버리지 ETF 본전·탈출 계산기</div>
+    <h1>본주가 <em>몇 %</em> 올라야<br />탈출할까?</h1>
+    <p class="sub">물타기·환율·변동성 끌림까지 바로 계산</p>
+    <div class="chips">
+      <span>SOXL<small>3x</small></span><span>TQQQ<small>3x</small></span><span>NVDL<small>2x</small></span><span>TSLL<small>2x</small></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="head"><b>SOXL<small>3배</small></b><span>내 탈출 조건</span></div>
+    <p class="label">현재 손실률</p>
+    <p class="big">-50.00%</p>
+    <div class="row"><span>본전까지 ETF가</span><b>+100.00%</b></div>
+    <div class="row"><span>본주 기준</span><b>+25.99% ~ +36.49%</b></div>
+    <div class="water">
+      <p>$1,500 물타면</p>
+      <div class="bar"><span>지금</span><i style="--w:100%;--c:#cbd5e1"></i><b>+100%</b></div>
+      <div class="bar"><span>물 탄 뒤</span><i style="--w:50%;--c:#3b82f6"></i><b>+50%</b></div>
+    </div>
+  </div>
+</body>
+</html>

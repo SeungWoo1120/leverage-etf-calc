@@ -26,9 +26,13 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
+      # Pages 주소(origin)와 경로(base_path)를 알려 준다. 나중에 커스텀 도메인을 붙이면 경로는 자동으로 비워진다.
+      - id: pages
+        uses: actions/configure-pages@v6
       - run: npm run build
         env:
-          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          NEXT_PUBLIC_SITE_URL: ${{ steps.pages.outputs.origin }}
       - uses: actions/upload-pages-artifact@v5
         with:
           path: out

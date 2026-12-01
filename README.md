@@ -17,6 +17,7 @@ npm run build   # out/ 폴더로 정적 내보내기
 - 종목·배수·변동성 가정값: `lib/presets.ts`
 - 계산식과 테스트: `lib/calc.ts`, `lib/calc.test.ts`
 - 광고·후원 자리: `components/Slots.tsx` (지금은 비어 있음)
+- 파비콘·공유 미리보기: `app/icon.svg`, `app/apple-icon.png`, `app/opengraph-image.png` (미리보기 원본과 다시 찍는 법은 `scripts/og-image.html`)
 
 ## 배포
 
