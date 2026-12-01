@@ -24,6 +24,14 @@ export const viewport: Viewport = { themeColor: '#f2f4f6' };
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="ko">
+      <head>
+        {/* 한글 웹폰트 Pretendard. 화면에 쓰인 글자만 내려받는 동적 서브셋이라 가볍다. */}
+        <link
+          rel="stylesheet"
+          crossOrigin="anonymous"
+          href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
